@@ -250,3 +250,19 @@ table.tbl{width:100%;border-collapse:collapse}
 .chart .dot-a{fill:var(--sf);stroke:#1B4332;stroke-width:3}.chart .ar-a{fill:#1B4332;opacity:.08}
 .lg-a{background:#1B4332}.lg-b{background:#FFC641}.lg-c{background:#86AF99}.lg-g{background:#9CA3AF}
 @media (prefers-color-scheme:dark){.c-a{fill:#5fae86;stroke:#5fae86}.chart .ln-a{stroke:#5fae86}.chart .dot-a{stroke:#5fae86}.chart .ar-a{fill:#5fae86}.lg-a{background:#5fae86}.chart .ln-c{stroke:#e5b93c}}
+
+/* ---------- FGD & Sarpras (v1.1) ---------- */
+.sbar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--bd);min-width:110px}.sbar i{display:block;height:100%}.sbar .b{background:#1B4332}.sbar .r{background:#FFC641}.sbar .x{background:#dc2626}
+@media (prefers-color-scheme:dark){.sbar .b{background:#5fae86}}
+.fgdr{display:flex;gap:12px;padding:16px;border:1px solid var(--bd);border-radius:var(--r);background:var(--sf)}.fgdr.sol{border-color:#86d3a3;background:var(--ok-bg)}
+.fgdr .isi{white-space:pre-wrap;word-break:break-word;margin-top:6px;line-height:23px}
+.thr.fg{align-items:flex-start}.thr.fg .t{font-weight:600;line-height:20px;display:block}.thr.fg small{max-width:none;white-space:normal}
+.fgdesc{background:var(--bg);border:1px solid var(--bd);border-radius:var(--r2);padding:14px 16px;white-space:pre-wrap;word-break:break-word;line-height:23px}
+.fgdhasil{background:var(--ok-bg);color:var(--ok-tx);border:1px solid #9ad8b0;border-radius:var(--r2);padding:12px 14px}
+.mt4{margin-top:4px}.sm{font-size:12px}
+.num{font-variant-numeric:tabular-nums;text-align:right}
+.kond{display:inline-flex;gap:10px;font-size:12px;font-weight:600}.kond b.b{color:var(--ok-tx)}.kond b.r{color:var(--wn-tx)}.kond b.x{color:var(--er-tx)}
+.fgcol{display:flex;flex-direction:column;min-height:0}
+
+.split>*,.chatv,.chatv .hd .grow,.fgdr .grow,.msgs{min-width:0}.fgdesc,.fgdr .isi{overflow-wrap:anywhere}
+@media (max-width:700px){.chatv .comp select{width:100%!important}.chatv .comp .btn{flex:1}.chatv .hd{flex-wrap:wrap}}
